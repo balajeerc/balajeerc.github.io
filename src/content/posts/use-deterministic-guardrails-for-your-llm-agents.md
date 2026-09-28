@@ -143,6 +143,12 @@ And in my agent rules, I mandate that the agent always runs `pnpm check` before 
 
 Furthermore, I use `pnpm check` as a pre-commit hook so that even if the agent misses running the checks, at commit time, they are run and any violations get flagged.
 
+## Template project
+
+If you want a quick way to get started with the guardrail-enabled workflow above, you can use my opinionated [TypeScript agentic project template](https://github.com/balajeerc/ts-agentic-template).
+
+Fair warning, though: since I use this template as a base for all my TypeScript projects, it contains many more stringent and opinionated choices that might not be what you want. But you can likely get your agent to whittle it down to what you're comfortable with.
+
 ## Conclusion
 
 As with most posts related to agentic coding, most of this is anecdotal. However, the primary takeaway would be that the linting and static analysis tools available today are pretty great. And that even adding a few of these as guardrails for your agentic LLM assistants will go a long way to improving the resulting code quality.
